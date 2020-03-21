@@ -19,9 +19,9 @@
 | 0 | 9 |
 | 1 | 13 |
 
-Total de Pontos: 22
-Sprints: 2
-Velocity: 11
+Total de Pontos: 22 <br>
+Sprints: 2 <br>
+Velocity: 11 <br>
 
 ### 1.4 Retrospectiva
 
