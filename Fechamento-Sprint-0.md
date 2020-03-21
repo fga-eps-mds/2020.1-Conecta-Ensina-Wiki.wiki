@@ -25,37 +25,42 @@ Velocity: 9
 ### 1.4 Retrospectiva
 
 <table>
-	<tr>
-		<th> Pontos Positivo  </th>
-		<th> Pontos Negativos </th>
-		<th> A Melhorar </th>
-	</tr>
+<tr>
 
-	<tr>
-		<td> 	- Termos cliente real. <br>
-			- Sabemos de onde partir. <br>
-			- Adesão rápida ao projeto. <br>
-			- Fácil a comunicação para tirada de dúvidas e marcação de reuniões (presenciais ou não). <br>
-		</td>
+<th> Pontos Positivo  </th>
+<td>
+- Termos cliente real. <br>
+- Sabemos de onde partir. <br>
+- Adesão rápida ao projeto. <br>
+- Fácil a comunicação para tirada de dúvidas e marcação de reuniões (presenciais ou não). <br>
+</td>
+</tr>
 
-		<td>	- Quarentena <br>
-			- Faltou organização na definição da Sprint. <br>
-			- Dificuldade com pareamentos a distância e falta de aulas presenciais. <br>
-			- Redução de desempenho. <br>
-			- Teve apenas uma daily. <br>
-		</td>
+<tr>
+<th> Pontos Negativos </th>
+<td>
+- Quarentena <br>
+- Faltou organização na definição da Sprint. <br>
+- Dificuldade com pareamentos a distância e falta de aulas presenciais. <br>
+- Redução de desempenho. <br>
+- Teve apenas uma daily. <br>
+</td>
+</tr>
 
-		<td>	- Organização na definição da Sprint. <br>
-			- Melhorar o pareamento. <br>
-			- Usar mais ferramentas para organização. <br>
-			- Seguir a metodologia de Dailys. <br>
-		</td>
-	</tr>
+<tr>
+<th> A Melhorar </th>
+<td>
+- Organização na definição da Sprint. <br>
+- Melhorar o pareamento. <br>
+- Usar mais ferramentas para organização. <br>
+- Seguir a metodologia de Dailys. <br>
+</td>
+</tr>
 </table>
 
 ### 1.5 Quadro de Conhecimento
 
-![Quadro de Conhecimento](image/quadro-de-conhecimento-sprint-1.png)
+![Quadro de Conhecimento](https://github.com/fga-eps-mds/2020.1-Conecta-Ensina/wiki/image/quadro-de-conhecimento-sprint-1.png)
 
 ### 1.6 Análise do Scrum Master
 
