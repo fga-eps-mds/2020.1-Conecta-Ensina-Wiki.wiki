@@ -11,7 +11,7 @@
 
 <ul> Sprint 1
 	<li> <a href="https://github.com/fga-eps-mds/2020.1-Conecta-Ensina/wiki/Planejamento-Sprint-1"> Planejamento </a> </li>
-	<li> <a href="https://github.com/fga-eps-mds/2020.1-Conecta-Ensina/wiki/Fechamento-Sprint-0"> Fechamento </a> </li>
+	<li> <a href="https://github.com/fga-eps-mds/2020.1-Conecta-Ensina/wiki/Fechamento-Sprint-1"> Fechamento </a> </li>
 </ul>
 
 <ul> Sprint 2
