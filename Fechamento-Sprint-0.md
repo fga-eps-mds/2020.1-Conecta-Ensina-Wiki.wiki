@@ -7,8 +7,7 @@
 | Definição do time | Concluído |
 | Definição do tema | Concluído |
 | Criação do git | Concluído |
-| Dojo de git | Concluído |
-| Dojo de metodologia ágil | Concluído |
+| Definição dos meios de comunicação | Concluído |
 
 ### 1.2 Burndown
 
@@ -16,11 +15,11 @@
 
 | Sprint | Pontos Concluídos |
 |--------|-------------------|
-| 0 | 9 |
+| 0 | 8 |
 
-Total de Pontos: 9 <br>
+Total de Pontos: 8 <br>
 Sprints: 1 <br>
-Velocity: 9 <br>
+Velocity: 8 <br>
 
 ### 1.4 Retrospectiva
 
@@ -31,20 +30,23 @@ Velocity: 9 <br>
 <td>
 - Formarmos time e tema rápidamente. <br>
 - Todos concordaram com o projeto. <br>
+- Vários membros estudaram a tecnologia durante o período de pausa. <br>
 </td>
 </tr>
 
 <tr>
 <th> Pontos Negativos </th>
 <td>
-- Pressão com a matéria <br>
+- Pressão com a matéria. <br>
+- Incertezas quanto ao tema que foi evoluído durante a pausa e quanto a matéria online. <br>
 </td>
 </tr>
 
 <tr>
 <th> A Melhorar </th>
 <td>
-- Definir todos os meios de comunicação. <br>
+- Voltar a conversar mais. <br>
+- Corrigir erros vistos antes da pausa. <br>
 </td>
 </tr>
 </table>
@@ -55,4 +57,4 @@ Velocity: 9 <br>
 
 ## 2. Indicadores de Qualidade do Código
 
-Ainda não desenvolvemos código nesta Sprint
+Ainda não desenvolvemos código nesta Sprint.
