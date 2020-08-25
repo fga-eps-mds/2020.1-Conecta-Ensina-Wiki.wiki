@@ -1,6 +1,6 @@
 ## 1. Resumo
 
-Período: 10/03/2020 - 14/03/2020 <br>
+Período: 17/08/2020 - 24/08/2020 <br>
 Scrum master: Paulo Lopes <br>
 Product Owner: João Pedro <br>
 Devops: Igor Veludo <br>
@@ -12,10 +12,9 @@ Devops: Igor Veludo <br>
 | Definição do time | 3 |
 | Definição do tema | 3 |
 | Criação do git | 1 |
-| Dojo de git | 1 |
-| Dojo de metodologia ágil | 1 |
+| Definição dos meios de comunicação | 1 |
 
-Total de pontos: 9
+Total de pontos: 8
 
 ## 3. Pareamentos
 
