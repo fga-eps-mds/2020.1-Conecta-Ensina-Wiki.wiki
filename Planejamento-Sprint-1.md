@@ -11,16 +11,16 @@ Devops: Igor Veludo <br>
 |---------|--------|
 | Roadmap | 3 |
 | Definição das tecnologias | 3 |
-| Backlog do produto | 3 |
+| Configuração da wiki | 1 |
 | Identidade visual do projeto | 1 |
 
-Total de pontos: 10
+Total de pontos: 8
 
 ## 3. Pareamentos
 
 | Equipe | Tarefas | Total de Pontos |
 |-------|---------|-----------------|
-| Denniel William, Edvan e Rhuan | Documento de Visão | 3 |
+| Denniel William, Edvan e Rhuan | Identidade Visual | 1 |
 | Igor e Matheus | Roadmap | 3 |
-| João Pedro e Júlio | Identidade visual do projeto | 4 |
+| João Pedro e Júlio | Configuração da wiki | 1 |
 | João Vitor e Paulo | Definição das tecnologias | 3 |
