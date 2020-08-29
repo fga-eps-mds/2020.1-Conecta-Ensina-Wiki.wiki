@@ -20,7 +20,7 @@
     | Atividade | Horário |
     | ------ | ------ |
     | Dailys | Terça e Quinta as 20h. |
-    | Fim de Sprint | Sábado as 20h. |
+    | Fim de Sprint | Sábado as 14h. |
     | Pareamento | Decidido pelo par. |
     - ## Comunicação Externa
         - ### Professor
