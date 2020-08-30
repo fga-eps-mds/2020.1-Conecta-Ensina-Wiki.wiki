@@ -4,7 +4,7 @@
 
 | Histórias Planejadas | Status |
 |----------------------|--------|
-| Roadmap | Concluído |
+| Roadmap | Não concluído |
 | Configuração da wiki | Concluído |
 | Definição das tecnologias | Concluído |
 | Identidade visual do projeto | Concluído |
