@@ -50,11 +50,3 @@ Velocity: 8 <br>
 </td>
 </tr>
 </table>
-
-### 1.5 Quadro de Conhecimento
-
-![Quadro de Conhecimento](https://github.com/fga-eps-mds/2020.1-Conecta-Ensina/wiki/image/quadro-de-conhecimento-sprint-0.png)
-
-## 2. Indicadores de Qualidade do Código
-
-Ainda não desenvolvemos código nesta Sprint.
