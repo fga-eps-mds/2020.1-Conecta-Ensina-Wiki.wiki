@@ -4,9 +4,8 @@
 
 | Histórias Planejadas | Status |
 |----------------------|--------|
-| Documento de visão | Concluído |
 | Roadmap | Concluído |
-| Backlog do produto | Concluído |
+| Configuração da wiki | Concluído |
 | Definição das tecnologias | Concluído |
 | Identidade visual do projeto | Concluído |
 
@@ -16,12 +15,12 @@
 
 | Sprint | Pontos Concluídos |
 |--------|-------------------|
-| 0 | 9 |
-| 1 | 13 |
+| 0 | 8 |
+| 1 | 5 |
 
-Total de Pontos: 22 <br>
+Total de Pontos: 13 <br>
 Sprints: 2 <br>
-Velocity: 11 <br>
+Velocity: 6,5 <br>
 
 ### 1.4 Retrospectiva
 
@@ -65,17 +64,9 @@ Velocity: 11 <br>
 
 ### 1.6 Análise do Scrum Master
 
-Deveríamos ter seguido melhor a metodologia, e definirmos melhor o backlog do produto, porém o 
-time está bem animado e colaborando com o projeto. Se definirmos melhor as Sprints o projeto tem
-tudo para dar certo.
+Houve uma demora em marcar a primeira reunião com o cliente e sabermos exatamente o projeto proposto, mas agora temos uma noção melhor do projeto e estamos motivados tanto com o projeto quanto com a participação do cliente.
 
 ### 1.7 Análise do Product Owner
 
 Faltava detalhar melhor as funcionalidades para começar a desenvolver melhor o produto mas o 
 cliente está bem disposto e animado com o projeto e fácil de contactar e marcar reuniões.
-
-## 2. Indicadores de Qualidade do Código
-
-Ainda não desenvolvemos código nesta Sprint
-
-## EVM
