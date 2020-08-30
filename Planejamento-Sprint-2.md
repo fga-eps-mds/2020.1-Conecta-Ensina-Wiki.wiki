@@ -10,17 +10,18 @@ Devops: Igor Veludo <br>
 | Tarefa | Pontos |
 |--------|--------|
 | Documento de visão | 3 |
-| Protótipo de baixa fidelidade | 3 |
-| Configuração do Docker| 3 |
-| Casos de uso | 5 |
+| Backlog do Produto | 3 |
+| Protótipo de baixa fidelidade | 1 |
+| Configuração do Docker| 5 |
+| Especificação dos casos de uso | 3 |
 
-Total de pontos: 14
+Total de pontos: 15
 
 ## 3. Pareamentos
 
 | Dupla | Tarefas | Total de Pontos |
 |-------|---------|-----------------|
 | Igor e Júlio | Configuração do Docker | 5 |
-| João Pedro e Mateus | Protótipo de baixa fidelidade | 3 |
-| Paulo e João Vitor | Casos de uso | 3 |
+| João Pedro e Mateus | Protótipo de baixa fidelidade e backlog do produto | 4 |
+| Paulo e João Vitor | Especificação dos casos de uso | 3 |
 | Denniel, Edvan e Rhuan | Documento de visão | 3 |
