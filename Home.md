@@ -1,5 +1,6 @@
 # Conecta-Ensina
 
+A wiki do projeto pode ser acessada [aqui](https://fga-eps-mds.github.io/2020.1-Conecta-Ensina-Wiki/).
 # Equipe
 
 | Membro | GitHub | Email |
